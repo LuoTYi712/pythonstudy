@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ac211e89-553e-4591-bf06-12021bd1de55" name="更改" comment="可以了吗" />
+    <list default="true" id="ac211e89-553e-4591-bf06-12021bd1de55" name="更改" comment="可以了吗">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/大二下python/3月8实验一3.py" beforeDir="false" afterPath="$PROJECT_DIR$/大二下python/3月8实验一3.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -51,6 +54,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Python.3月8实验一3.executor": "Run",
     "Python.__init__.executor": "Run",
     "Python.clicker_gui.executor": "Run",
     "Python.create_ppt.executor": "Run",
@@ -206,6 +210,7 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/pythonstudy$clicker_gui.coverage" NAME="clicker_gui 覆盖结果" MODIFIED="1741414595511" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/pythonstudy$383.coverage" NAME="3月8实验一3 覆盖结果" MODIFIED="1741459049172" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
     <SUITE FILE_PATH="coverage/pythonstudy$.coverage" NAME="足球 覆盖结果" MODIFIED="1741414516698" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/数学建模足球" />
     <SUITE FILE_PATH="coverage/pythonstudy$__init__.coverage" NAME="__init__ 覆盖结果" MODIFIED="1719537435122" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../../app/python/Lib/zipfile" />
     <SUITE FILE_PATH="coverage/pythonstudy$gua_app.coverage" NAME="gua_app 覆盖结果" MODIFIED="1741414571520" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
