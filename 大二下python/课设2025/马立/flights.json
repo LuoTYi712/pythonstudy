@@ -1,0 +1,24 @@
+{
+  "7": {
+    "departure": "bj",
+    "destination": "xian",
+    "departure_time": "2021-1-1 1:1",
+    "arrival_time": "2022-2-2 1:1",
+    "price": 20.0,
+    "discount": 0.2,
+    "total_seats": 10,
+    "available_seats": 10,
+    "passengers": []
+  },
+  "12": {
+    "departure": "西安",
+    "destination": "北京",
+    "departure_time": "2025-5-5 5:05",
+    "arrival_time": "2025-5-6 5:05",
+    "price": 100.0,
+    "discount": 0.5,
+    "total_seats": 100,
+    "available_seats": 100,
+    "passengers": []
+  }
+}

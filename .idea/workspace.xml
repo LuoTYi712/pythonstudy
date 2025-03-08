@@ -4,9 +4,71 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ac211e89-553e-4591-bf06-12021bd1de55" name="更改" comment="可以了吗">
+    <list default="true" id="ac211e89-553e-4591-bf06-12021bd1de55" name="更改" comment="随机生成10个数，10个元素都小于10。然后，插入元素“5，在第六个位置插入元素“99”，输出最大值和偶数位的值。">
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/pythonstudy.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sqlDataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/.idea/Qingmo.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/static/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/static/img/upload/20260105114059_690973_63894678983092.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/static/img/upload/20260105114101_357722_63894678983092.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/templates/404.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/templates/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/templates/query.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/Qingmo/templates/upload.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/.idea/qingmo.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/routes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/static/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/templates/ai.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/templates/daily.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/templates/dynasty.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/templates/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/templates/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/qingmo-grok/templates/register.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/机器学习课设12月30/低光照条件下的图像增强.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/第六章/11章.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/第六章/CART.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/第六章/ID3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/第六章/机器学习期中三模型.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/第六章/机器学习期中论文.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/第六章/梯度下降.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大三上/第六章/第六章决策树.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/数据库课设/2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/数据库课设/chat2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/数据库课设/database_schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/数据库课设/ui.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/数据库课设/yy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/暑假爬虫/ltyjpg.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/暑假爬虫/青墨.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/课设2025/ppt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/课设2025/王哲/客户资料管理录入.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/课设2025/赵嘉伟/订票.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/课设2025/赵嘉伟/退票.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/课设2025/飞机-文心一言.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/课设2025/飞机deep.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/大二下python/课设2025/马立/按航班号查询.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/大二下python/3月8实验一3.py" beforeDir="false" afterPath="$PROJECT_DIR$/大二下python/3月8实验一3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/大二下python/3月8实验一3.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,8 +78,21 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="SQL File" />
+        <option value="HTML File" />
         <option value="Python Script" />
       </list>
+    </option>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
     </option>
   </component>
   <component name="Git.Settings">
@@ -43,66 +118,129 @@
     &quot;accountId&quot;: &quot;3b416451-433d-44e7-b053-3bc260994d75&quot;
   }
 }</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/大二下python/课设2025/main.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="PerforceDirect.Settings">
+    <option name="CHARSET" value="无" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
   <component name="ProjectId" id="2iTYoBiUfxqpzZSJFIXrdLYa12y" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.3月8实验一3.executor": "Run",
-    "Python.__init__.executor": "Run",
-    "Python.clicker_gui.executor": "Run",
-    "Python.create_ppt.executor": "Run",
-    "Python.gua_app.executor": "Run",
-    "Python.text.executor": "Run",
-    "Python.洛天依.executor": "Run",
-    "Python.足球.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/C/pythonstudy",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.stylelint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.stylelint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "vcs.Git",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript 调试.base.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript 调试.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript 调试.青墨.html.executor&quot;: &quot;Run&quot;,
+    &quot;Python.11章.executor&quot;: &quot;Run&quot;,
+    &quot;Python.2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.202页.executor&quot;: &quot;Run&quot;,
+    &quot;Python.3月26第二次.executor&quot;: &quot;Run&quot;,
+    &quot;Python.3月8实验一3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.4月24实验三.executor&quot;: &quot;Run&quot;,
+    &quot;Python.5月21实验四五.executor&quot;: &quot;Run&quot;,
+    &quot;Python.6月20七.executor&quot;: &quot;Run&quot;,
+    &quot;Python.6月25课设飞机订票系统.executor&quot;: &quot;Run&quot;,
+    &quot;Python.CART.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ID3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.__init__.executor&quot;: &quot;Run&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.chat2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.clicker_gui.executor&quot;: &quot;Run&quot;,
+    &quot;Python.create_ppt.executor&quot;: &quot;Run&quot;,
+    &quot;Python.gua_app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.hospital_system_complete.executor&quot;: &quot;Run&quot;,
+    &quot;Python.looking.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ltyjpg.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ppt.executor&quot;: &quot;Run&quot;,
+    &quot;Python.text.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ui.executor&quot;: &quot;Run&quot;,
+    &quot;Python.yy.executor&quot;: &quot;Run&quot;,
+    &quot;Python.低光照条件下的图像增强.executor&quot;: &quot;Run&quot;,
+    &quot;Python.客户资料管理录入.executor&quot;: &quot;Run&quot;,
+    &quot;Python.按航班号查询.executor&quot;: &quot;Run&quot;,
+    &quot;Python.数据库-门诊预约.executor&quot;: &quot;Run&quot;,
+    &quot;Python.机器学习期中三模型.executor&quot;: &quot;Run&quot;,
+    &quot;Python.机器学习期中论文.executor&quot;: &quot;Run&quot;,
+    &quot;Python.梯度下降.executor&quot;: &quot;Run&quot;,
+    &quot;Python.洛天依.executor&quot;: &quot;Run&quot;,
+    &quot;Python.第二章课后.executor&quot;: &quot;Run&quot;,
+    &quot;Python.第六章决策树.executor&quot;: &quot;Run&quot;,
+    &quot;Python.第十七章代码.executor&quot;: &quot;Run&quot;,
+    &quot;Python.订票.executor&quot;: &quot;Run&quot;,
+    &quot;Python.足球.executor&quot;: &quot;Run&quot;,
+    &quot;Python.飞机-文心一言.executor&quot;: &quot;Run&quot;,
+    &quot;Python.飞机deep.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/C/pythonstudy&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.stylelint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.stylelint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;,
+    &quot;数据库脚本.database_schema.sql.executor&quot;: &quot;Run&quot;
   },
-  "keyToStringList": {
-    "ChangesTree.GroupingKeys": []
+  &quot;keyToStringList&quot;: {
+    &quot;ChangesTree.GroupingKeys&quot;: [],
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql_aurora_aws&quot;,
+      &quot;mysql&quot;
+    ],
+    &quot;RunConfigurationTargetLRU&quot;: [
+      &quot;065ecf1c-6e67-40da-a76d-01e70306efcb&quot;,
+      &quot;1465bee4-a7f4-45f8-bdaa-0f32e3e6c705&quot;
+    ],
+    &quot;com.intellij.ide.scratch.LRUPopupBuilder$1/&quot;: [
+      &quot;MySQL&quot;
+    ],
+    &quot;com.intellij.ide.scratch.LRUPopupBuilder$1/SQL 方言&quot;: [
+      &quot;MySQL&quot;,
+      &quot;Dynamo&quot;
+    ]
   }
-}]]></component>
-  <component name="RunManager">
-    <configuration name="create_ppt" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
-      <module name="pythonstudy" />
-      <option name="ENV_FILES" value="$PROJECT_DIR$" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/create_ppt.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\C\pythonstudy\大三上\第六章" />
+      <recent name="D:\C\pythonstudy\大二下python\数据库课设" />
+      <recent name="D:\C\pythonstudy\大二下python\课设2025" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JavaScript 调试.青墨.html">
+    <configuration name="database_schema.sql" type="DatabaseScript" editBeforeRun="true" nameIsGenerated="true">
+      <script-file value="$PROJECT_DIR$/大二下python/数据库课设/database_schema.sql" />
+      <script-mode>FILE</script-mode>
+      <data-source id="1465bee4-a7f4-45f8-bdaa-0f32e3e6c705" />
       <method v="2" />
     </configuration>
+    <configuration name="青墨.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/pythonstudy/大二下python/暑假爬虫/青墨.html" useBuiltInWebServerPort="true">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JavaScript 调试.青墨.html" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -133,6 +271,31 @@
       <workItem from="1741443011088" duration="1068000" />
       <workItem from="1741449999688" duration="620000" />
       <workItem from="1741450664713" duration="1271000" />
+      <workItem from="1743004185058" duration="924000" />
+      <workItem from="1745465472981" duration="2725000" />
+      <workItem from="1747806747338" duration="465000" />
+      <workItem from="1747807238773" duration="1734000" />
+      <workItem from="1749205962880" duration="1099000" />
+      <workItem from="1750417589794" duration="513000" />
+      <workItem from="1750786867897" duration="5365000" />
+      <workItem from="1750926983788" duration="3528000" />
+      <workItem from="1751360863295" duration="656000" />
+      <workItem from="1751376997729" duration="876000" />
+      <workItem from="1751378672837" duration="17038000" />
+      <workItem from="1751538497334" duration="25387000" />
+      <workItem from="1752492276570" duration="2549000" />
+      <workItem from="1760874908723" duration="571000" />
+      <workItem from="1761488552345" duration="1688000" />
+      <workItem from="1764503873946" duration="2441000" />
+      <workItem from="1765714202900" duration="3497000" />
+      <workItem from="1765728203218" duration="274000" />
+      <workItem from="1766898561666" duration="6333000" />
+      <workItem from="1767071715646" duration="2585000" />
+      <workItem from="1767075699690" duration="377000" />
+      <workItem from="1767081488214" duration="6344000" />
+      <workItem from="1767140114101" duration="83000" />
+      <workItem from="1767140863085" duration="395000" />
+      <workItem from="1767581546323" duration="2751000" />
     </task>
     <task id="LOCAL-00001" summary="0,这是干啥用的？">
       <option name="closed" value="true" />
@@ -174,7 +337,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741451465060</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="随机生成10个数，10个元素都小于10。然后，插入元素“5，在第六个位置插入元素“99”，输出最大值和偶数位的值。">
+      <option name="closed" value="true" />
+      <created>1741460171167</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1741460171167</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -185,7 +356,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -195,7 +378,8 @@
     <MESSAGE value="0,这是干啥用的？" />
     <MESSAGE value="传上去了吗" />
     <MESSAGE value="可以了吗" />
-    <option name="LAST_COMMIT_MESSAGE" value="可以了吗" />
+    <MESSAGE value="随机生成10个数，10个元素都小于10。然后，插入元素“5，在第六个位置插入元素“99”，输出最大值和偶数位的值。" />
+    <option name="LAST_COMMIT_MESSAGE" value="随机生成10个数，10个元素都小于10。然后，插入元素“5，在第六个位置插入元素“99”，输出最大值和偶数位的值。" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -209,12 +393,33 @@
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/pythonstudy$clicker_gui.coverage" NAME="clicker_gui 覆盖结果" MODIFIED="1741414595511" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/pythonstudy$383.coverage" NAME="3月8实验一3 覆盖结果" MODIFIED="1741459049172" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
-    <SUITE FILE_PATH="coverage/pythonstudy$.coverage" NAME="足球 覆盖结果" MODIFIED="1741414516698" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/数学建模足球" />
-    <SUITE FILE_PATH="coverage/pythonstudy$__init__.coverage" NAME="__init__ 覆盖结果" MODIFIED="1719537435122" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../../app/python/Lib/zipfile" />
-    <SUITE FILE_PATH="coverage/pythonstudy$gua_app.coverage" NAME="gua_app 覆盖结果" MODIFIED="1741414571520" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/pythonstudy$383.coverage" NAME="3月8实验一3 覆盖结果" MODIFIED="1741533403499" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
+    <SUITE FILE_PATH="coverage/pythonstudy$looking.coverage" NAME="looking 覆盖结果" MODIFIED="1750927011265" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/课设2025" />
+    <SUITE FILE_PATH="coverage/pythonstudy$ID3.coverage" NAME="ID3 覆盖结果" MODIFIED="1766898733585" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大三上/第六章" />
+    <SUITE FILE_PATH="coverage/pythonstudy$ltyjpg.coverage" NAME="ltyjpg 覆盖结果" MODIFIED="1752494017867" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/暑假爬虫" />
+    <SUITE FILE_PATH="coverage/pythonstudy$gua_app.coverage" NAME="gua_app 覆盖结果" MODIFIED="1751377118262" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二上" />
     <SUITE FILE_PATH="coverage/pythonstudy$create_ppt.coverage" NAME="create_ppt 覆盖结果" MODIFIED="1741414952869" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/pythonstudy$625.coverage" NAME="6月25课设飞机订票系统 覆盖结果" MODIFIED="1750788246653" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
+    <SUITE FILE_PATH="coverage/pythonstudy$app.coverage" NAME="app 覆盖结果" MODIFIED="1751423717267" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/数据库课设" />
+    <SUITE FILE_PATH="coverage/pythonstudy$ppt.coverage" NAME="ppt 覆盖结果" MODIFIED="1750790422669" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/课设2025" />
+    <SUITE FILE_PATH="coverage/pythonstudy$yy.coverage" NAME="yy 覆盖结果" MODIFIED="1751609085990" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/数据库课设" />
+    <SUITE FILE_PATH="coverage/pythonstudy$chat2.coverage" NAME="chat2 覆盖结果" MODIFIED="1751805022889" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/数据库课设" />
+    <SUITE FILE_PATH="coverage/pythonstudy$11.coverage" NAME="11章 覆盖结果" MODIFIED="1764505842742" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大三上/第六章" />
+    <SUITE FILE_PATH="coverage/pythonstudy$_.coverage" NAME="数据库-门诊预约 覆盖结果" MODIFIED="1751383922759" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/数据库课设" />
+    <SUITE FILE_PATH="coverage/pythonstudy$521.coverage" NAME="5月21实验四五 覆盖结果" MODIFIED="1749206953111" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
+    <SUITE FILE_PATH="coverage/pythonstudy$clicker_gui.coverage" NAME="clicker_gui 覆盖结果" MODIFIED="1751377108116" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二上" />
+    <SUITE FILE_PATH="coverage/pythonstudy$.coverage" NAME="低光照条件下的图像增强 覆盖结果" MODIFIED="1767140874395" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大三上/机器学习课设12月30" />
+    <SUITE FILE_PATH="coverage/pythonstudy$620.coverage" NAME="6月20七 覆盖结果" MODIFIED="1750418014494" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
+    <SUITE FILE_PATH="coverage/pythonstudy$hospital_system_complete.coverage" NAME="hospital_system_complete 覆盖结果" MODIFIED="1751611450566" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../../Download" />
+    <SUITE FILE_PATH="coverage/pythonstudy$__init__.coverage" NAME="__init__ 覆盖结果" MODIFIED="1719537435122" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../../app/python/Lib/zipfile" />
+    <SUITE FILE_PATH="coverage/pythonstudy$deep.coverage" NAME="飞机deep 覆盖结果" MODIFIED="1750789460737" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
+    <SUITE FILE_PATH="coverage/pythonstudy$424.coverage" NAME="4月24实验三 覆盖结果" MODIFIED="1745507622858" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
+    <SUITE FILE_PATH="coverage/pythonstudy$326.coverage" NAME="3月26第二次 覆盖结果" MODIFIED="1743004398500" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
+    <SUITE FILE_PATH="coverage/pythonstudy$202.coverage" NAME="202页 覆盖结果" MODIFIED="1766898747802" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大三上/第六章" />
+    <SUITE FILE_PATH="coverage/pythonstudy$2.coverage" NAME="2 覆盖结果" MODIFIED="1751804987511" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/数据库课设" />
+    <SUITE FILE_PATH="coverage/pythonstudy$CART.coverage" NAME="CART 覆盖结果" MODIFIED="1766898740254" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大三上/第六章" />
+    <SUITE FILE_PATH="coverage/pythonstudy$main.coverage" NAME="main 覆盖结果" MODIFIED="1750786953073" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python" />
     <SUITE FILE_PATH="coverage/pythonstudy$text.coverage" NAME="text 覆盖结果" MODIFIED="1719537957488" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../../app/python/Lib/site-packages/pptx/enum" />
+    <SUITE FILE_PATH="coverage/pythonstudy$ui.coverage" NAME="ui 覆盖结果" MODIFIED="1751804538686" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/大二下python/数据库课设" />
   </component>
 </project>

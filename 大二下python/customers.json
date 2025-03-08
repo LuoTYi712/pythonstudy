@@ -1,0 +1,32 @@
+[
+    {
+        "customer_id": "C0001",
+        "name": "张三",
+        "id_number": "110101199001011234"
+    },
+    {
+        "customer_id": "C0002",
+        "name": "李四",
+        "id_number": "310101199102025678"
+    },
+    {
+        "customer_id": "C0003",
+        "name": "王五",
+        "id_number": "440101199203039012"
+    },
+    {
+        "customer_id": "C0004",
+        "name": "赵六",
+        "id_number": "510101199304043456"
+    },
+    {
+        "customer_id": "C0005",
+        "name": "钱七",
+        "id_number": "330101199405057890"
+    },
+    {
+        "customer_id": "C0006",
+        "name": "ls",
+        "id_number": "7788"
+    }
+]

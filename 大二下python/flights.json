@@ -1,0 +1,112 @@
+[
+    {
+        "flight_id": "CA1234",
+        "departure_city": "北京",
+        "arrival_city": "上海",
+        "departure_time": "2025-07-01 08:30",
+        "arrival_time": "2025-07-01 10:50",
+        "price": 1200.0,
+        "discount": 0.9,
+        "total_seats": 150,
+        "available_seats": 148
+    },
+    {
+        "flight_id": "MU2345",
+        "departure_city": "上海",
+        "arrival_city": "广州",
+        "departure_time": "2025-07-01 12:15",
+        "arrival_time": "2025-07-01 14:30",
+        "price": 1500.0,
+        "discount": 0.85,
+        "total_seats": 180,
+        "available_seats": 179
+    },
+    {
+        "flight_id": "CZ3456",
+        "departure_city": "广州",
+        "arrival_city": "深圳",
+        "departure_time": "2025-07-01 15:40",
+        "arrival_time": "2025-07-01 16:30",
+        "price": 800.0,
+        "discount": 0.95,
+        "total_seats": 120,
+        "available_seats": 117
+    },
+    {
+        "flight_id": "HU4567",
+        "departure_city": "深圳",
+        "arrival_city": "北京",
+        "departure_time": "2025-07-01 18:20",
+        "arrival_time": "2025-07-01 21:00",
+        "price": 1800.0,
+        "discount": 0.8,
+        "total_seats": 200,
+        "available_seats": 199
+    },
+    {
+        "flight_id": "CA5678",
+        "departure_city": "北京",
+        "arrival_city": "成都",
+        "departure_time": "2025-07-02 09:10",
+        "arrival_time": "2025-07-02 11:50",
+        "price": 1600.0,
+        "discount": 0.88,
+        "total_seats": 160,
+        "available_seats": 158
+    },
+    {
+        "flight_id": "MU6789",
+        "departure_city": "成都",
+        "arrival_city": "上海",
+        "departure_time": "2025-07-02 13:30",
+        "arrival_time": "2025-07-02 16:00",
+        "price": 1400.0,
+        "discount": 0.92,
+        "total_seats": 170,
+        "available_seats": 170
+    },
+    {
+        "flight_id": "CZ7890",
+        "departure_city": "上海",
+        "arrival_city": "杭州",
+        "departure_time": "2025-07-02 17:45",
+        "arrival_time": "2025-07-02 18:45",
+        "price": 600.0,
+        "discount": 0.95,
+        "total_seats": 100,
+        "available_seats": 100
+    },
+    {
+        "flight_id": "HU8901",
+        "departure_city": "杭州",
+        "arrival_city": "深圳",
+        "departure_time": "2025-07-02 20:15",
+        "arrival_time": "2025-07-02 22:30",
+        "price": 1300.0,
+        "discount": 0.87,
+        "total_seats": 150,
+        "available_seats": 150
+    },
+    {
+        "flight_id": "CA9012",
+        "departure_city": "深圳",
+        "arrival_city": "重庆",
+        "departure_time": "2025-07-03 10:30",
+        "arrival_time": "2025-07-03 12:30",
+        "price": 1200.0,
+        "discount": 0.9,
+        "total_seats": 160,
+        "available_seats": 160
+    },
+    {
+        "flight_id": "MU0123",
+        "departure_city": "重庆",
+        "arrival_city": "北京",
+        "departure_time": "2025-07-03 14:45",
+        "arrival_time": "2025-07-03 17:30",
+        "price": 1700.0,
+        "discount": 0.85,
+        "total_seats": 180,
+        "available_seats": 180
+    }
+]

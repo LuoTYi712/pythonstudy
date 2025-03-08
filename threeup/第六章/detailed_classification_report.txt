@@ -1,0 +1,198 @@
+人脸识别实验详细报告
+==================================================
+
+
+决策树模型:
+------------------------------
+                           precision    recall  f1-score   support
+
+            George_W_Bush       0.12      0.33      0.18         3
+             Colin_Powell       1.00      0.33      0.50         3
+               Tony_Blair       0.00      0.00      0.00         3
+          Donald_Rumsfeld       0.00      0.00      0.00         3
+        Gerhard_Schroeder       0.20      0.33      0.25         3
+             Ariel_Sharon       0.00      0.00      0.00         3
+              Hugo_Chavez       0.00      0.00      0.00         3
+        Junichiro_Koizumi       0.00      0.00      0.00         3
+            Jean_Chretien       0.00      0.00      0.00         3
+            John_Ashcroft       0.00      0.00      0.00         3
+           Jacques_Chirac       0.33      0.33      0.33         3
+          Serena_Williams       0.00      0.00      0.00         3
+           Vladimir_Putin       0.00      0.00      0.00         3
+Luiz_Inacio_Lula_da_Silva       0.00      0.00      0.00         3
+  Gloria_Macapagal_Arroyo       0.00      0.00      0.00         3
+    Arnold_Schwarzenegger       0.00      0.00      0.00         3
+        Jennifer_Capriati       0.00      0.00      0.00         3
+               Laura_Bush       0.00      0.00      0.00         3
+           Lleyton_Hewitt       0.40      0.67      0.50         3
+         Alejandro_Toledo       0.00      0.00      0.00         3
+                Hans_Blix       0.00      0.00      0.00         3
+          Nestor_Kirchner       0.00      0.00      0.00         3
+             Andre_Agassi       0.00      0.00      0.00         3
+             Alvaro_Uribe       0.00      0.00      0.00         3
+    Megawati_Sukarnoputri       0.00      0.00      0.00         3
+        Silvio_Berlusconi       0.00      0.00      0.00         3
+                Tom_Ridge       0.00      0.00      0.00         3
+               Kofi_Annan       0.00      0.00      0.00         3
+             Roh_Moo-hyun       0.00      0.00      0.00         3
+              Vicente_Fox       0.00      0.00      0.00         3
+
+                 accuracy                           0.07        90
+                macro avg       0.07      0.07      0.06        90
+             weighted avg       0.07      0.07      0.06        90
+
+支持向量机模型:
+------------------------------
+                           precision    recall  f1-score   support
+
+            George_W_Bush       0.00      0.00      0.00         3
+             Colin_Powell       0.00      0.00      0.00         3
+               Tony_Blair       0.00      0.00      0.00         3
+          Donald_Rumsfeld       0.00      0.00      0.00         3
+        Gerhard_Schroeder       1.00      0.33      0.50         3
+             Ariel_Sharon       0.00      0.00      0.00         3
+              Hugo_Chavez       0.00      0.00      0.00         3
+        Junichiro_Koizumi       0.00      0.00      0.00         3
+            Jean_Chretien       0.00      0.00      0.00         3
+            John_Ashcroft       0.11      0.33      0.17         3
+           Jacques_Chirac       0.00      0.00      0.00         3
+          Serena_Williams       1.00      0.33      0.50         3
+           Vladimir_Putin       0.00      0.00      0.00         3
+Luiz_Inacio_Lula_da_Silva       0.17      0.33      0.22         3
+  Gloria_Macapagal_Arroyo       0.00      0.00      0.00         3
+    Arnold_Schwarzenegger       0.00      0.00      0.00         3
+        Jennifer_Capriati       0.00      0.00      0.00         3
+               Laura_Bush       0.00      0.00      0.00         3
+           Lleyton_Hewitt       0.33      0.33      0.33         3
+         Alejandro_Toledo       0.00      0.00      0.00         3
+                Hans_Blix       0.00      0.00      0.00         3
+          Nestor_Kirchner       0.00      0.00      0.00         3
+             Andre_Agassi       0.00      0.00      0.00         3
+             Alvaro_Uribe       0.00      0.00      0.00         3
+    Megawati_Sukarnoputri       0.00      0.00      0.00         3
+        Silvio_Berlusconi       0.00      0.00      0.00         3
+                Tom_Ridge       0.00      0.00      0.00         3
+               Kofi_Annan       0.00      0.00      0.00         3
+             Roh_Moo-hyun       0.00      0.00      0.00         3
+              Vicente_Fox       0.00      0.00      0.00         3
+
+                 accuracy                           0.06        90
+                macro avg       0.09      0.06      0.06        90
+             weighted avg       0.09      0.06      0.06        90
+
+随机森林模型:
+------------------------------
+                           precision    recall  f1-score   support
+
+            George_W_Bush       0.00      0.00      0.00         3
+             Colin_Powell       0.00      0.00      0.00         3
+               Tony_Blair       0.00      0.00      0.00         3
+          Donald_Rumsfeld       0.00      0.00      0.00         3
+        Gerhard_Schroeder       0.50      0.33      0.40         3
+             Ariel_Sharon       0.50      0.33      0.40         3
+              Hugo_Chavez       0.00      0.00      0.00         3
+        Junichiro_Koizumi       0.00      0.00      0.00         3
+            Jean_Chretien       0.00      0.00      0.00         3
+            John_Ashcroft       0.00      0.00      0.00         3
+           Jacques_Chirac       0.50      0.33      0.40         3
+          Serena_Williams       0.50      0.33      0.40         3
+           Vladimir_Putin       0.00      0.00      0.00         3
+Luiz_Inacio_Lula_da_Silva       0.00      0.00      0.00         3
+  Gloria_Macapagal_Arroyo       0.20      0.33      0.25         3
+    Arnold_Schwarzenegger       0.00      0.00      0.00         3
+        Jennifer_Capriati       0.00      0.00      0.00         3
+               Laura_Bush       0.00      0.00      0.00         3
+           Lleyton_Hewitt       0.33      0.33      0.33         3
+         Alejandro_Toledo       0.00      0.00      0.00         3
+                Hans_Blix       0.00      0.00      0.00         3
+          Nestor_Kirchner       0.00      0.00      0.00         3
+             Andre_Agassi       0.00      0.00      0.00         3
+             Alvaro_Uribe       0.00      0.00      0.00         3
+    Megawati_Sukarnoputri       0.20      0.33      0.25         3
+        Silvio_Berlusconi       0.00      0.00      0.00         3
+                Tom_Ridge       0.33      0.33      0.33         3
+               Kofi_Annan       0.00      0.00      0.00         3
+             Roh_Moo-hyun       0.33      0.33      0.33         3
+              Vicente_Fox       0.00      0.00      0.00         3
+
+                 accuracy                           0.10        90
+                macro avg       0.11      0.10      0.10        90
+             weighted avg       0.11      0.10      0.10        90
+
+K近邻模型:
+------------------------------
+                           precision    recall  f1-score   support
+
+            George_W_Bush       0.00      0.00      0.00         3
+             Colin_Powell       0.12      0.67      0.20         3
+               Tony_Blair       0.00      0.00      0.00         3
+          Donald_Rumsfeld       0.25      0.33      0.29         3
+        Gerhard_Schroeder       0.11      0.33      0.17         3
+             Ariel_Sharon       0.00      0.00      0.00         3
+              Hugo_Chavez       0.00      0.00      0.00         3
+        Junichiro_Koizumi       0.00      0.00      0.00         3
+            Jean_Chretien       0.00      0.00      0.00         3
+            John_Ashcroft       0.00      0.00      0.00         3
+           Jacques_Chirac       0.00      0.00      0.00         3
+          Serena_Williams       0.00      0.00      0.00         3
+           Vladimir_Putin       0.00      0.00      0.00         3
+Luiz_Inacio_Lula_da_Silva       0.00      0.00      0.00         3
+  Gloria_Macapagal_Arroyo       0.00      0.00      0.00         3
+    Arnold_Schwarzenegger       0.00      0.00      0.00         3
+        Jennifer_Capriati       0.00      0.00      0.00         3
+               Laura_Bush       0.00      0.00      0.00         3
+           Lleyton_Hewitt       0.00      0.00      0.00         3
+         Alejandro_Toledo       0.00      0.00      0.00         3
+                Hans_Blix       0.00      0.00      0.00         3
+          Nestor_Kirchner       0.00      0.00      0.00         3
+             Andre_Agassi       0.00      0.00      0.00         3
+             Alvaro_Uribe       0.00      0.00      0.00         3
+    Megawati_Sukarnoputri       0.00      0.00      0.00         3
+        Silvio_Berlusconi       0.00      0.00      0.00         3
+                Tom_Ridge       0.00      0.00      0.00         3
+               Kofi_Annan       0.00      0.00      0.00         3
+             Roh_Moo-hyun       0.00      0.00      0.00         3
+              Vicente_Fox       0.00      0.00      0.00         3
+
+                 accuracy                           0.04        90
+                macro avg       0.02      0.04      0.02        90
+             weighted avg       0.02      0.04      0.02        90
+
+LDA模型:
+------------------------------
+                           precision    recall  f1-score   support
+
+            George_W_Bush       0.00      0.00      0.00         3
+             Colin_Powell       0.00      0.00      0.00         3
+               Tony_Blair       0.00      0.00      0.00         3
+          Donald_Rumsfeld       0.00      0.00      0.00         3
+        Gerhard_Schroeder       0.33      0.33      0.33         3
+             Ariel_Sharon       0.20      0.33      0.25         3
+              Hugo_Chavez       0.20      0.33      0.25         3
+        Junichiro_Koizumi       0.00      0.00      0.00         3
+            Jean_Chretien       0.00      0.00      0.00         3
+            John_Ashcroft       0.00      0.00      0.00         3
+           Jacques_Chirac       0.00      0.00      0.00         3
+          Serena_Williams       0.33      0.33      0.33         3
+           Vladimir_Putin       0.00      0.00      0.00         3
+Luiz_Inacio_Lula_da_Silva       0.00      0.00      0.00         3
+  Gloria_Macapagal_Arroyo       0.00      0.00      0.00         3
+    Arnold_Schwarzenegger       0.00      0.00      0.00         3
+        Jennifer_Capriati       0.00      0.00      0.00         3
+               Laura_Bush       0.00      0.00      0.00         3
+           Lleyton_Hewitt       0.00      0.00      0.00         3
+         Alejandro_Toledo       0.00      0.00      0.00         3
+                Hans_Blix       0.00      0.00      0.00         3
+          Nestor_Kirchner       0.00      0.00      0.00         3
+             Andre_Agassi       0.00      0.00      0.00         3
+             Alvaro_Uribe       0.00      0.00      0.00         3
+    Megawati_Sukarnoputri       0.00      0.00      0.00         3
+        Silvio_Berlusconi       0.00      0.00      0.00         3
+                Tom_Ridge       0.00      0.00      0.00         3
+               Kofi_Annan       0.00      0.00      0.00         3
+             Roh_Moo-hyun       0.00      0.00      0.00         3
+              Vicente_Fox       0.00      0.00      0.00         3
+
+                 accuracy                           0.04        90
+                macro avg       0.04      0.04      0.04        90
+             weighted avg       0.04      0.04      0.04        90

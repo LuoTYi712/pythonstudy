@@ -1,0 +1,13 @@
+{
+  "7": {
+    "departure": "西安",
+    "destination": "北京",
+    "departure_time": "2000-9-9 5:10",
+    "arrival_time": "2025-9-9 5:10",
+    "price": 9999.0,
+    "discount": 0.5,
+    "total_seats": 100,
+    "available_seats": 100,
+    "passengers": []
+  }
+}

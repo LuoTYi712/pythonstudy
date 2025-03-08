@@ -1,0 +1,50 @@
+[
+    {
+        "order_id": "O0001",
+        "customer_id": "C0001",
+        "flight_id": "CA1234",
+        "ticket_count": 2,
+        "order_time": "2025-06-20 10:30:45",
+        "status": "active"
+    },
+    {
+        "order_id": "O0002",
+        "customer_id": "C0002",
+        "flight_id": "MU2345",
+        "ticket_count": 1,
+        "order_time": "2025-06-21 14:15:20",
+        "status": "active"
+    },
+    {
+        "order_id": "O0003",
+        "customer_id": "C0003",
+        "flight_id": "CZ3456",
+        "ticket_count": 3,
+        "order_time": "2025-06-22 09:45:10",
+        "status": "active"
+    },
+    {
+        "order_id": "O0004",
+        "customer_id": "C0001",
+        "flight_id": "HU4567",
+        "ticket_count": 1,
+        "order_time": "2025-06-23 16:20:30",
+        "status": "active"
+    },
+    {
+        "order_id": "O0005",
+        "customer_id": "C0004",
+        "flight_id": "CA5678",
+        "ticket_count": 2,
+        "order_time": "2025-06-24 11:10:15",
+        "status": "active"
+    },
+    {
+        "order_id": "O0006",
+        "customer_id": "C0001",
+        "flight_id": "CA1234",
+        "ticket_count": 10,
+        "order_time": "2025-06-26 17:27:26",
+        "status": "active"
+    }
+]
