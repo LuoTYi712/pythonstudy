@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-5" style="font-family: 'Ma Shan Zheng', cursive; font-size: 3rem;">书法朝代时间轴</h2>
+<div class="timeline">
+    {% for dynasty in dynasties %}
+    <div class="container-timeline {% if loop.index is odd %}left{% else %}right{% endif %}">
+        <div class="content">
+            <a href="{{ url_for('dynasty', dynasty=dynasty) }}" class="btn btn-lg btn-primary w-100">{{ dynasty }}</a>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-6 mb-3">
+        <a href="{{ url_for('daily') }}" class="btn btn-warning btn-lg w-100 py-5"><h4>每日推荐</h4></a>
+    </div>
+    <div class="col-md-6 mb-3">
+        <a href="{{ url_for('ai') }}" class="btn btn-success btn-lg w-100 py-5"><h4>AI书法评测 & 识景作诗</h4></a>
+    </div>
+</div>
+{% endblock %}

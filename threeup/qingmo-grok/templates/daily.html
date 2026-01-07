@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">每日推荐</h2>
+<div class="text-center">
+    <img src="{{ url_for('static', filename='images/daily_poem.jpg') }}" class="img-fluid rounded" alt="每日诗词">
+    <h4 class="mt-4">王安石 《元日》</h4>
+    <p class="lead">
+        爆竹声中一岁除，春风送暖入屠苏。<br>
+        千门万户曈曈日，总把新桃换旧符。
+    </p>
+</div>
+<a href="{{ url_for('index') }}" class="btn btn-secondary mt-4">返回</a>
+{% endblock %}

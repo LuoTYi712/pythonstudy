@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">{{ dynasty }}书法名帖</h2>
+<div class="row">
+    {% for z in zitie_list %}
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/' + z.image) }}" class="card-img-top" alt="{{ z.title }}">
+            <div class="card-body">
+                <h5 class="card-title">{{ z.title }}</h5>
+                <p class="card-text">作者：{{ z.author }}</p>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+<a href="{{ url_for('index') }}" class="btn btn-secondary">返回主页</a>
+{% endblock %}
