@@ -21,7 +21,7 @@ def get_db_connection():
         raise
 
 # ==================== 智普AI配置（关键） ====================
-ZHIPU_API_KEY = "12231d01d5634c1282b0792dce2f0e00.EXicDV6njgoKwjFu"  # 替换为你的API Key
+ZHIPU_API_KEY = "60ddba5baf344b42b45f905132b5f20f.9BXJU7s2ft1n9VdU"  # 替换为你的API Key
 ZHIPU_CHAT_MODEL = "glm-4v-plus"        # 图文理解/聊天模型
 ZHIPU_IMAGE_MODEL = "cogview-4-250304"  # 文生图模型（和你提供的代码一致）
 
